@@ -127,7 +127,7 @@ export default function AdminDashboard() {
                 </h1>
 
                 <p className="mt-1 text-sm text-slate-400">
-                  MediBook database management
+                  MediBook-2 database management
                 </p>
               </div>
 
